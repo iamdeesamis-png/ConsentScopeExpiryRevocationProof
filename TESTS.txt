@@ -1,0 +1,5 @@
+Repo46 test evidence
+Command: .ci/run-tests.sh
+Result: PASS — 10/10 tests; compileall PASS.
+Coverage: exact scope, over-scope, expiry boundary, future-issued grant, revocation, replay, empty nonce, schema strictness, immutable revoke operation.
+All fixtures synthetic. No real consent, identity, signatures, provider, network or external action.

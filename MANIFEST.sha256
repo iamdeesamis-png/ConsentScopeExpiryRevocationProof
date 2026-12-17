@@ -1,0 +1,11 @@
+c1b3367caf473fee54872565fb9c17a7a164e3d33fed75f0544ab3593b1047bb  ./.ci/run-tests.sh
+254e2bbfe5f94f8aa9bf37161931bb25caff0ea0c3c33869575e39de62801ff9  ./LICENSE
+f716c6fa5659678a8155029ad00d28d96e7b555ce16defea0590e5b7c8254ae6  ./README.md
+0f8637a4fdabef68b0b70dfc1db1d070096927f940d6b1e54d462c4a47b65dbd  ./SECURITY.md
+875b9effc695c85c55a8a15b8c5f8b368e208ec6e9d791fbdaaf75948abfff1e  ./STATUS.md
+dc310b5a2c7e412281d4962300625a5bc140939fe6929ba1a54e6f01ce4d5afc  ./TESTS.txt
+10c58ca984dd5d2436cff7373fac597803e46460e62fdc35db6940201ca5da7b  ./consentproof/__init__.py
+9a007f79a55f7679a226a5eec110de9aafe8015e6f8fea3ee0b5bbb56bd98d7a  ./consentproof/core.py
+eb29b2ae176a2367767a3842b39a3298b9bcb1f9ce57d344b474ec6eef9e7702  ./examples/synthetic-grant.json
+8dd1b6ea30ddb93462c782d6053db78b7d5057fe0a43a21bbac085dbd0e885aa  ./schemas/consent-grant.schema.json
+0a7812eb4a2366012bc5e899b8e08afd0db4cdc83bef6996d4acdb0ec66360f8  ./tests/test_consent.py

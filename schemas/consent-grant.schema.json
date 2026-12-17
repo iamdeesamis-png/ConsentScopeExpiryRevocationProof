@@ -1,0 +1,1 @@
+{"type":"object","required":["grant_id","subject","scopes","issued_at","expires_at","revoked"],"additionalProperties":false,"properties":{"grant_id":{"type":"string"},"subject":{"type":"string"},"scopes":{"type":"array","items":{"type":"string"}},"issued_at":{"type":"number"},"expires_at":{"type":"number"},"revoked":{"type":"boolean"}}}
